@@ -943,8 +943,11 @@
                     ? 'Erro de ligação ao servidor. Tente novamente mais tarde.'
                     : 'Server connection error. Please try again later.');
             } finally {
-                submitBtn.disabled = false;
-                submitBtn.textContent = submitBtn.dataset.pt || 'CONFIRMAR MARCAÇÃO';
+                // Only reset button if form is still visible (not on success)
+                if (!bookingForm.hidden) {
+                    submitBtn.disabled = false;
+                    submitBtn.textContent = submitBtn.dataset.pt || 'CONFIRMAR MARCAÇÃO';
+                }
             }
         });
 
