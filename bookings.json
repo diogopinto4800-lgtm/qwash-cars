@@ -1,1 +1,69 @@
-[]
+[
+  {
+    "id": 1797442701749,
+    "name": "Test User",
+    "email": "test@test.com",
+    "phone": "912345678",
+    "vehicle": "Test Car",
+    "date": "2026-12-30",
+    "time": "14:00",
+    "service": "premium",
+    "message": "Test",
+    "status": "pendente",
+    "createdAt": "2026-12-16T17:38:21.749Z"
+  },
+  {
+    "status": "pendente",
+    "id": 1797442639545,
+    "name": "Test User",
+    "email": "test@test.com",
+    "phone": "912345678",
+    "vehicle": "Test Car",
+    "date": "2026-12-30",
+    "time": "14:00",
+    "service": "premium",
+    "message": "Test",
+    "createdAt": "2026-12-16T17:37:19.545Z"
+  },
+  {
+    "status": "recusado",
+    "id": 1797442557314,
+    "name": "Test User",
+    "email": "test@test.com",
+    "phone": "912345678",
+    "vehicle": "Test Car",
+    "date": "2026-12-30",
+    "time": "14:00",
+    "service": "premium",
+    "message": "Test",
+    "createdAt": "2026-12-16T17:35:57.314Z",
+    "adminNote": "Cliente não compareceu"
+  },
+  {
+    "status": "pendente",
+    "id": 1797442518701,
+    "name": "Test User",
+    "email": "test@test.com",
+    "phone": "912345678",
+    "vehicle": "Test Car",
+    "date": "2026-12-30",
+    "time": "14:00",
+    "service": "premium",
+    "message": "Test",
+    "createdAt": "2026-12-16T17:35:18.701Z"
+  },
+  {
+    "status": "reagendado",
+    "id": 1797442207448,
+    "name": "Test User",
+    "email": "test@test.com",
+    "phone": "912345678",
+    "vehicle": "Test Car",
+    "date": "2026-12-31",
+    "time": "15:00",
+    "service": "premium",
+    "message": "Test booking",
+    "createdAt": "2026-12-16T17:30:07.448Z",
+    "adminNote": "Remarcado para amanhã"
+  }
+]

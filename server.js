@@ -118,6 +118,19 @@ app.delete('/api/admin/bookings', (req, res) => {
     }
 });
 
+// Rota para submissão de avaliações
+app.post('/api/review', async (req, res) => {
+    try {
+        const { rating, message } = req.body;
+        if (!rating) {
+            return res.status(400).json({ error: 'Por favor, selecione uma nota.' });
+        }
+        res.json({ success: true, rating, message: message || '' });
+    } catch (error) {
+        res.status(500).json({ error: 'Erro interno.' });
+    }
+});
+
 // Rota de status (Aceitar/Recusar/Reagendar) com envio de email simples garantido
 app.post('/api/admin/bookings/:id/status', async (req, res) => {
     try {
