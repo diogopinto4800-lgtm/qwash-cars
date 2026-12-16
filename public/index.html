@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qwash Cars - Detailing & Lavagem Premium</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.9/dist/lenis.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <!-- Particle Canvas Background -->
+    <canvas id="particleCanvas" class="particle-canvas"></canvas>
+
+    <!-- NAVBAR -->
+    <header class="navbar" data-scroll-header>
+        <div class="nav-container">
+            <a href="#hero" class="brand">
+                <div class="brand-logo-wrapper">
+                    <img src="assets/logo.jpg" alt="Qwash Cars Logo" class="brand-logo-img" loading="lazy">
+                </div>
+                <div class="brand-text">
+                    <span class="brand-title">QWASH <span class="accent-red">CARS</span></span>
+                    <span class="brand-tagline">YOU DRIVE, WE CARE</span>
+                </div>
+            </a>
+
+            <nav class="nav-menu">
+                <a href="#services" class="nav-link" data-pt="Serviços" data-en="Services">Serviços</a>
+                <a href="#gallery" class="nav-link" data-pt="Galeria" data-en="Gallery">Galeria</a>
+                <a href="#process" class="nav-link" data-pt="Como funciona" data-en="How it works">Como funciona</a>
+                <a href="#contact" class="nav-link" data-pt="Contacto" data-en="Contact">Contacto</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="langBtn" class="lang-switch-btn" type="button" aria-label="Alternar Idioma">
+                    <span id="langPt" class="lang-opt active">PT</span>
+                    <span class="lang-sep">|</span>
+                    <span id="langEn" class="lang-opt">EN</span>
+                </button>
+                <a href="#booking" class="cta-button magnetic" data-pt="MARCAR LAVAGEM" data-en="BOOK WASH">MARCAR LAVAGEM</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-layer">
+            <div class="hero-gradient-orb orb-1"></div>
+            <div class="hero-gradient-orb orb-2"></div>
+            <div class="hero-grid-pattern"></div>
+        </div>
+        <div class="container hero-grid">
+            <div class="hero-left">
+                <span class="badge" data-pt="DETAILING AUTOMÓVEL · ALBUFEIRA" data-en="AUTO DETAILING · ALBUFEIRA">DETAILING AUTOMÓVEL · ALBUFEIRA</span>
+                <h1 class="hero-title" data-pt="O teu carro, outra vez impecável." data-en="Your car, spotless again.">
+                    O teu carro, <br><span class="accent-red">outra vez impecável.</span>
+                </h1>
+                <p class="hero-desc" data-pt="Lavagem simples, detalhada, premium ou ao domicílio. Agendamento online rápido sem complicações." data-en="Simple, detailed, premium or mobile wash. Quick and hassle-free online booking.">
+                    Lavagem simples, detalhada, premium ou ao domicílio. Agendamento online rápido sem complicações.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#booking" class="btn-main magnetic" data-pt="MARCAR AGORA" data-en="BOOK NOW">MARCAR AGORA</a>
+                    <a href="#services" class="btn-sec magnetic" data-pt="VER SERVIÇOS" data-en="SEE SERVICES">VER SERVIÇOS</a>
+                </div>
+
+                <!-- Testimonials Marquee -->
+                <div class="testimonials-marquee">
+                    <div class="marquee-track" id="marqueeTrack"></div>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="hero-car-showcase">
+                    <div class="car-frame">
+                        <img src="assets/audi-before.jpg" alt="Audi A5 Antes da Lavagem" class="hero-car-img" loading="eager">
+                        <div class="car-glow"></div>
+                        <div class="car-reflection"></div>
+                    </div>
+                    <div class="floating-cards">
+                        <div class="float-card float-1">
+                            <span class="float-icon">✨</span>
+                            <span class="float-text" data-pt="Lavagem Premium" data-en="Premium Wash">Lavagem Premium</span>
+                        </div>
+                        <div class="float-card float-2">
+                            <span class="float-icon">🔍</span>
+                            <span class="float-text" data-pt="Detalhamento" data-en="Detailing">Detalhamento</span>
+                        </div>
+                        <div class="float-card float-3">
+                            <span class="float-icon">🛡️</span>
+                            <span class="float-text" data-pt="Proteção" data-en="Protection">Proteção</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span data-pt="Role para descobrir" data-en="Scroll to discover">Role para descobrir</span>
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section class="section" id="services">
+        <div class="container">
+            <div class="section-head">
+                <span class="subhead" data-pt="SERVIÇOS" data-en="SERVICES">SERVIÇOS</span>
+                <h2 data-pt="Escolhe o cuidado certo" data-en="Choose the right care">Escolhe o cuidado certo</h2>
+                <p data-pt="Tratamento profissional de lavagem e detailing automóvel em Albufeira." data-en="Professional car wash and detailing treatment in Albufeira.">Tratamento profissional de lavagem e detailing automóvel em Albufeira.</p>
+            </div>
+
+            <div class="services-grid">
+                <article class="service-card magnetic">
+                    <div class="card-visual">
+                        <div class="card-icon-wrapper">
+                            <span class="card-icon">🚗</span>
+                        </div>
+                        <div class="card-glow"></div>
+                    </div>
+                    <div class="card-content">
+                        <span class="badge-service" data-pt="Lavagem Básica" data-en="Basic Wash">Lavagem Básica</span>
+                        <h3 data-pt="Lavagem Simples" data-en="Simple Wash">Lavagem Simples</h3>
+                        <p class="card-desc" data-pt="O essencial para o teu carro brilhar por fora e por dentro." data-en="The essentials for your car to shine inside and out.">O essencial para o teu carro brilhar por fora e por dentro.</p>
+                        <ul class="card-features">
+                            <li data-pt="Lavagem exterior completa" data-en="Full exterior wash">Lavagem exterior completa</li>
+                            <li data-pt="Aspiração do interior" data-en="Interior vacuum">Aspiração do interior</li>
+                            <li data-pt="Limpeza de plásticos interiores" data-en="Interior plastics cleaned">Limpeza de plásticos interiores</li>
+                            <li data-pt="Limpeza de vidros" data-en="Glass cleaning">Limpeza de vidros</li>
+                        </ul>
+                        <button class="card-cta magnetic" data-pt="Escolher este serviço" data-en="Choose this service">Escolher este serviço</button>
+                    </div>
+                </article>
+
+                <article class="service-card magnetic featured">
+                    <span class="featured-badge" data-pt="MAIS PEDIDO" data-en="MOST POPULAR">MAIS PEDIDO</span>
+                    <div class="card-visual">
+                        <div class="card-icon-wrapper">
+                            <span class="card-icon">✨</span>
+                        </div>
+                        <div class="card-glow"></div>
+                    </div>
+                    <div class="card-content">
+                        <span class="badge-service" data-pt="Lavagem Premium" data-en="Premium Wash">Lavagem Premium</span>
+                        <h3 data-pt="Lavagem Premium" data-en="Premium Wash">Lavagem Premium</h3>
+                        <p class="card-desc" data-pt="Tratamento completo com detalhes que fazem a diferença." data-en="Complete treatment with details that make the difference.">Tratamento completo com detalhes que fazem a diferença.</p>
+                        <ul class="card-features">
+                            <li data-pt="Lavagem exterior e interior completa" data-en="Full exterior & interior wash">Lavagem exterior e interior completa</li>
+                            <li data-pt="Limpeza e higienização de tapetes" data-en="Deep carpet cleaning">Limpeza e higienização de tapetes</li>
+                            <li data-pt="Hidratação de plásticos int. e ext." data-en="Plastic hydration int. & ext.">Hidratação de plásticos int. e ext.</li>
+                            <li data-pt="Lavagem de jantes e brilho nos pneus" data-en="Wheel wash & tyre shine">Lavagem de jantes e brilho nos pneus</li>
+                            <li data-pt="Remoção de Pet Hair incluída 🐾" data-en="Pet Hair removal included 🐾">Remoção de Pet Hair incluída 🐾</li>
+                        </ul>
+                        <button class="card-cta magnetic" data-pt="Escolher este serviço" data-en="Choose this service">Escolher este serviço</button>
+                    </div>
+                </article>
+
+                <article class="service-card magnetic">
+                    <div class="card-visual">
+                        <div class="card-icon-wrapper">
+                            <span class="card-icon">🛋️</span>
+                        </div>
+                        <div class="card-glow"></div>
+                    </div>
+                    <div class="card-content">
+                        <span class="badge-service" data-pt="Lavagem de Estofos" data-en="Upholstery Wash">Lavagem de Estofos</span>
+                        <h3 data-pt="Lavagem de Estofos" data-en="Upholstery Wash">Lavagem de Estofos</h3>
+                        <p class="card-desc" data-pt="Renovação profunda dos tecidos e bancos do teu carro." data-en="Deep renewal of your car's fabrics and seats.">Renovação profunda dos tecidos e bancos do teu carro.</p>
+                        <ul class="card-features">
+                            <li data-pt="Lavagem profunda com extratora" data-en="Deep extraction wash">Lavagem profunda com extratora</li>
+                            <li data-pt="Remoção de nódoas e maus odores" data-en="Stain & odour removal">Remoção de nódoas e maus odores</li>
+                        </ul>
+                        <button class="card-cta magnetic" data-pt="Escolher este serviço" data-en="Choose this service">Escolher este serviço</button>
+                    </div>
+                </article>
+
+                <article class="service-card magnetic">
+                    <div class="card-visual">
+                        <div class="card-icon-wrapper">
+                            <span class="card-icon">🏠</span>
+                        </div>
+                        <div class="card-glow"></div>
+                    </div>
+                    <div class="card-content">
+                        <span class="badge-service" data-pt="Lavagem ao Domicílio" data-en="At-Home Wash">Lavagem ao Domicílio</span>
+                        <h3 data-pt="Lavagem ao Domicílio" data-en="At-Home Wash">Lavagem ao Domicílio</h3>
+                        <p class="card-desc" data-pt="Vamos até ti. Conforto total sem saíres de casa." data-en="We come to you. Total comfort without leaving home.">Vamos até ti. Conforto total sem saíres de casa.</p>
+                        <ul class="card-features">
+                            <li data-pt="Serviço na tua localização" data-en="Service at your location">Serviço na tua localização</li>
+                            <li data-pt="Conforto total sem deslocação" data-en="Full comfort without driving">Conforto total sem deslocação</li>
+                        </ul>
+                        <button class="card-cta magnetic" data-pt="Escolher este serviço" data-en="Choose this service">Escolher este serviço</button>
+                    </div>
+                </article>
+            </div>
+
+            <div class="notice-box">
+                <strong>⚠️ AVISO:</strong> Fora da lavagem detalhada e premium, será cobrado um valor adicional pela remoção de pet hair de acordo com o grau de sujidade.
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERIA DE TRABALHOS REAIS -->
+    <section class="section dark-bg" id="gallery">
+        <div class="container">
+            <div class="section-head">
+                <span class="subhead" data-pt="OS NOSSOS TRABALHOS" data-en="OUR WORK">OS NOSSOS TRABALHOS</span>
+                <h2 data-pt="Resultados reais, carros reais" data-en="Real results, real cars">Resultados reais, carros reais</h2>
+                <p data-pt="Explora cada projeto na totalidade. Clica para ver todas as fotos de cada carro." data-en="Explore each project fully. Click to see all photos of each car.">Explora cada projeto na totalidade. Clica para ver todas as fotos de cada carro.</p>
+            </div>
+
+            <div class="project-galleries">
+                <!-- Audi A5 Project -->
+                <article class="project-card magnetic" data-project="audi">
+                    <div class="project-cover">
+                        <img src="assets/audi-1.jpg" alt="Audi A5 - Lavagem Completa" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <span class="project-badge" data-pt="Lavagem Completa" data-en="Full Wash">Lavagem Completa</span>
+                                <h3>Audi A5</h3>
+                                <p data-pt="Ver todas as 12 fotos" data-en="View all 12 photos">Ver todas as 12 fotos</p>
+                            </div>
+                            <button class="view-project-btn magnetic">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="23 7 16 12 23 17 23 7"></polygon>
+                                    <rect x="1" y="5" width="15" height="14" rx="2"></rect>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- SEAT Ateca Project -->
+                <article class="project-card magnetic" data-project="seat">
+                    <div class="project-cover">
+                        <img src="assets/seat-1.jpg" alt="SEAT Ateca - Lavagem Premium" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <span class="project-badge" data-pt="Lavagem Premium" data-en="Premium Wash">Lavagem Premium</span>
+                                <h3>SEAT Ateca</h3>
+                                <p data-pt="Ver todas as 11 fotos" data-en="View all 11 photos">Ver todas as 11 fotos</p>
+                            </div>
+                            <button class="view-project-btn magnetic">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="23 7 16 12 23 17 23 7"></polygon>
+                                    <rect x="1" y="5" width="15" height="14" rx="2"></rect>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- VW Golf Project -->
+                <article class="project-card magnetic" data-project="golf">
+                    <div class="project-cover">
+                        <img src="assets/golf-1.jpg" alt="VW Golf - Limpeza Detalhada" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <span class="project-badge" data-pt="Limpeza Detalhada" data-en="Detailed Clean">Limpeza Detalhada</span>
+                                <h3>VW Golf</h3>
+                                <p data-pt="Ver todas as 9 fotos" data-en="View all 9 photos">Ver todas as 9 fotos</p>
+                            </div>
+                            <button class="view-project-btn magnetic">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="23 7 16 12 23 17 23 7"></polygon>
+                                    <rect x="1" y="5" width="15" height="14" rx="2"></rect>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECT MODAL -->
+    <div class="project-modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-backdrop"></div>
+        <div class="modal-container">
+            <button class="modal-close magnetic" aria-label="Fechar galeria">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <button class="modal-nav modal-prev magnetic" aria-label="Anterior">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            </button>
+            <button class="modal-nav modal-next magnetic" aria-label="Próximo">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </button>
+            <div class="modal-content">
+                <div class="modal-header">
+                    <span class="modal-badge" id="modalBadge"></span>
+                    <h2 id="modalTitle"></h2>
+                </div>
+                <div class="modal-gallery" id="modalGallery"></div>
+                <div class="modal-counter" id="modalCounter">1 / 12</div>
+                <div class="modal-thumbs" id="modalThumbs"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- COMO FUNCIONA -->
+    <section class="section" id="process">
+        <div class="container">
+            <div class="section-head">
+                <span class="subhead" data-pt="PROCESSO" data-en="PROCESS">PROCESSO</span>
+                <h2 data-pt="Como agendar a tua lavagem" data-en="How to book your wash">Como agendar a tua lavagem</h2>
+            </div>
+            <div class="process-steps">
+                <div class="step-card magnetic">
+                    <div class="step-num">01</div>
+                    <h3 data-pt="Escolhe o Serviço" data-en="Choose Service">Escolhe o Serviço</h3>
+                    <p data-pt="Simples, Premium, Estofos ou ao Domicílio." data-en="Simple, Premium, Upholstery or At-Home.">Simples, Premium, Estofos ou ao Domicílio.</p>
+                </div>
+                <div class="step-card magnetic">
+                    <div class="step-num">02</div>
+                    <h3 data-pt="Escolhe Dia e Hora" data-en="Pick Date & Time">Escolhe Dia e Hora</h3>
+                    <p data-pt="Seleciona o horário que melhor te convém." data-en="Select the slot that best fits your schedule.">Seleciona o horário que melhor te convém.</p>
+                </div>
+                <div class="step-card magnetic">
+                    <div class="step-num">03</div>
+                    <h3 data-pt="Confirmação Instantânea" data-en="Instant Confirmation">Confirmação Instantânea</h3>
+                    <p data-pt="O dono da Qwash recebe os teus dados por email." data-en="The Qwash owner receives your booking details.">O dono da Qwash recebe os teus dados por email.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORMULÁRIO DE MARCAÇÃO -->
+    <section class="section dark-bg" id="booking">
+        <div class="container booking-container">
+            <div class="booking-text">
+                <span class="subhead" data-pt="MARCAÇÃO ONLINE" data-en="ONLINE BOOKING">MARCAÇÃO ONLINE</span>
+                <h2 data-pt="Garante já o teu lugar" data-en="Secure your slot now">Garante já o teu lugar</h2>
+                <p data-pt="Preenche o formulário. O dono da Qwash Cars recebe a notificação por email para confirmar o teu agendamento." data-en="Fill out the form. The Qwash owner gets an instant notification to confirm your booking.">
+                    Preenche o formulário. O dono da Qwash Cars recebe a notificação por email para confirmar o teu agendamento.
+                </p>
+                <div class="contact-quick">
+                    <p>📧 <strong>diogopinto2800@gmail.com</strong></p>
+                    <p>📍 <strong>Albufeira / Algarve</strong></p>
+                    <p>📱 <strong>@qwash_cars</strong></p>
+                </div>
+            </div>
+
+            <form id="bookingForm" class="booking-form" novalidate>
+                <div class="form-grid">
+                    <div class="form-field">
+                        <label data-pt="Nome" data-en="Name">Nome</label>
+                        <input type="text" id="name" name="name" required placeholder="O teu nome" autocomplete="name">
+                    </div>
+                    <div class="form-field">
+                        <label data-pt="Email" data-en="Email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="teu@email.com" autocomplete="email">
+                    </div>
+                    <div class="form-field">
+                        <label data-pt="Contacto" data-en="Phone">Contacto</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="912 345 678" autocomplete="tel">
+                    </div>
+                    <div class="form-field">
+                        <label data-pt="Tipo de Veículo" data-en="Vehicle Type">Tipo de Veículo</label>
+                        <input type="text" id="vehicle" name="vehicle" required placeholder="Ex: BMW 320d">
+                    </div>
+                    <div class="form-field">
+                        <label data-pt="Dia" data-en="Date">Dia</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div class="form-field">
+                        <label data-pt="Horário" data-en="Time">Horário</label>
+                        <input type="time" id="time" name="time" required>
+                    </div>
+                    <div class="form-field full-width">
+                        <label data-pt="Serviço Pretendido" data-en="Desired Service">Serviço Pretendido</label>
+                        <select id="service" name="service" required>
+                            <option value="" data-pt="Seleciona o serviço" data-en="Select service">Seleciona o serviço</option>
+                            <option value="simples">Lavagem Simples</option>
+                            <option value="premium">Lavagem Premium</option>
+                            <option value="estofos">Lavagem de Estofos</option>
+                            <option value="domicilio">Lavagem ao Domicílio</option>
+                        </select>
+                    </div>
+                    <div class="form-field full-width">
+                        <label data-pt="Mensagem (Opcional)" data-en="Message (Optional)">Mensagem (Opcional)</label>
+                        <textarea id="message" name="message" rows="3" placeholder="Observações especiais..."></textarea>
+                    </div>
+                </div>
+                <button type="submit" id="submitBtn" class="form-submit-btn magnetic" data-pt="CONFIRMAR MARCAÇÃO" data-en="CONFIRM BOOKING">CONFIRMAR MARCAÇÃO</button>
+                <div id="formStatus" class="form-status-msg"></div>
+
+                <!-- Success State -->
+                <div class="form-success" id="formSuccess" hidden>
+                    <div class="success-icon">
+                        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="1.5">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="16 12 22 18 8 10"></polyline>
+                        </svg>
+                    </div>
+                    <h3 data-pt="Marcação Confirmada!" data-en="Booking Confirmed!">Marcação Confirmada!</h3>
+                    <p data-pt="Receberás um email com os detalhes. Obrigado por escolheres a Qwash Cars!" data-en="You'll receive an email with details. Thank you for choosing Qwash Cars!">Receberás um email com os detalhes. Obrigado por escolheres a Qwash Cars!</p>
+                    <button type="button" class="btn-new-booking magnetic" id="newBookingBtn" data-pt="Nova Marcação" data-en="New Booking">Nova Marcação</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- AVALIAÇÃO DE CLIENTES -->
+    <section class="section dark-bg" id="review">
+        <div class="container review-container">
+            <div class="review-text">
+                <span class="subhead" data-pt="AVALIAÇÕES" data-en="REVIEWS">AVALIAÇÕES</span>
+                <h2 data-pt="Avalie o nosso serviço" data-en="Rate our service">Avalie o nosso serviço</h2>
+                <p data-pt="A sua opinião ajuda-nos a melhorar." data-en="Your feedback helps us improve.">A sua opinião ajuda-nos a melhorar.</p>
+            </div>
+            <div class="review-form-wrapper">
+                <form id="reviewForm" class="review-form" novalidate>
+                    <div class="review-stars">
+                        <span class="subhead-small" data-pt="Nota" data-en="Rating">Nota</span>
+                        <div class="stars">
+                            <input type="radio" id="star5" name="rating" value="5"><label for="star5">★</label>
+                            <input type="radio" id="star4" name="rating" value="4"><label for="star4">★</label>
+                            <input type="radio" id="star3" name="rating" value="3"><label for="star3">★</label>
+                            <input type="radio" id="star2" name="rating" value="2"><label for="star2">★</label>
+                            <input type="radio" id="star1" name="rating" value="1"><label for="star1">★</label>
+                        </div>
+                    </div>
+                    <div class="form-field full-width">
+                        <label data-pt="Mensagem (Opcional)" data-en="Message (Optional)">Mensagem (Opcional)</label>
+                        <textarea id="reviewMessage" name="reviewMessage" rows="3" placeholder="Deixe a sua opinião..."></textarea>
+                    </div>
+                    <button type="submit" id="submitReviewBtn" class="review-submit-btn magnetic" data-pt="ENVIAR AVALIAÇÃO" data-en="SUBMIT REVIEW">ENVIAR AVALIAÇÃO</button>
+                    <div id="reviewStatus" class="review-status-msg"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+<!-- CONTACTO -->
+    <section class="section" id="contact">
+        <div class="container contact-grid-sec">
+            <div class="section-head" style="margin-bottom: 2rem;">
+                <span class="subhead" data-pt="CONTACTO" data-en="CONTACT">CONTACTO</span>
+                <h2 data-pt="Fala connosco" data-en="Talk to us">Fala connosco</h2>
+            </div>
+            <div class="contact-cards-flex">
+                <a class="contact-card-box magnetic" href="mailto:diogopinto2800@gmail.com">
+                    <span>✉️ EMAIL</span>
+                    <strong>diogopinto2800@gmail.com</strong>
+                </a>
+                <a class="contact-card-box magnetic" href="https://www.instagram.com/qwash_cars" target="_blank" rel="noopener">
+                    <span>◎ INSTAGRAM</span>
+                    <strong>@qwash_cars</strong>
+                </a>
+                <div class="contact-card-box magnetic">
+                    <span>📍 LOCALIZAÇÃO</span>
+                    <strong data-pt="Albufeira / Algarve" data-en="Albufeira / Algarve">Albufeira / Algarve</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <img src="assets/logo.jpg" alt="Qwash Cars" class="footer-logo" loading="lazy">
+                <p><strong>QWASH CARS</strong> — YOU DRIVE, WE CARE</p>
+            </div>
+            <p class="footer-sub">&copy; 2026 Qwash Cars. <span data-pt="Todos os direitos reservados." data-en="All rights reserved.">Todos os direitos reservados.</span></p>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

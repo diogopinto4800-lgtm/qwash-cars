@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qwash Cars - Lavagem de Carros</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="logo.png" alt="Qwash Cars">
+            <h1>Qwash Cars</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#services">Serviços</a></li>
+                <li><a href="#booking">Marcação</a></li>
+                <li><a href="#contact">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <h2>Lavagem Profissional para o Seu Carro</h2>
+        <p>Serviços premium com agendamento online. Fácil, rápido e confiável.</p>
+        <a href="#booking" class="btn">Agendar Agora</a>
+    </section>
+
+    <section id="services">
+        <h2>Nossos Serviços</h2>
+        <div class="service-cards">
+            <div class="card">
+                <h3>Lavagem Simples</h3>
+                <p>Limpeza completa do exterior e interior com produtos profissionais.</p>
+            </div>
+            <div class="card">
+                <h3>Lavagem Premium</h3>
+                <p>Tratamento completo com hidratação, polimento e limpeza de estofos.</p>
+            </div>
+            <div class="card">
+                <h3>Lavagem de Estofos</h3>
+                <p>Limpeza profunda de bancos e tapetes com extrator.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking">
+        <h2>Agende Seu Serviço</h2>
+        <form id="bookingForm">
+            <div class="form-group">
+                <label for="name">Nome:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="phone">Telefone:</label>
+                <input type="tel" id="phone" name="phone" required>
+            </div>
+            <div class="form-group">
+                <label for="vehicle">Tipo de Veículo:</label>
+                <input type="text" id="vehicle" name="vehicle" required>
+            </div>
+            <div class="form-group">
+                <label for="date">Data:</label>
+                <input type="date" id="date" name="date" required>
+            </div>
+            <div class="form-group">
+                <label for="time">Horário:</label>
+                <input type="time" id="time" name="time" required>
+            </div>
+            <button type="submit" class="btn">Confirmar Agendamento</button>
+        </form>
+    </section>
+
+    <section id="contact">
+        <h2>Contato</h2>
+        <p>Email: <a href="mailto:diogopinto2800@gmail.com">diogopinto2800@gmail.com</a></p>
+        <p>Horário de atendimento: Segunda a Sexta, 8h-18h</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Qwash Cars. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
